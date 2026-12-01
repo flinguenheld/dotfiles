@@ -127,9 +127,9 @@ Only what differs from Neovim's defaults (`options.lua`):
 
 ### To do
 
-- Languages (from Helix): Python (ty, ruff), Haskell (hls), Markdown (harper-ls, dprint, render-markdown),
+- Languages (from Helix): Haskell (hls), Markdown (harper-ls, dprint, render-markdown),
   TOML (taplo, crates-lsp, SchemaStore), JSON / CSS (biome), HTML (+ nvim-ts-autotag), KDL,
-  Bash (shfmt, no format on save), per-language rulers.
+  per-language rulers.
 - Plugins: trouble.nvim, crates.nvim, nvim-dap, persistence.nvim, guess-indent.nvim.
 - Optional: mini.align (Helix `&`), treesj (split / join), mini.move, a terminal toggle (`Snacks.terminal`),
   snacks scratch, dashboard customisation.

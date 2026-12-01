@@ -29,7 +29,8 @@ return {
     { "k", group = "comment" },
 
     -- Text objects from mini.ai (configs/miniai.lua): which-key's built-in labels for ab / at are Neovim's
-    { mode = { "o", "x" },
+    {
+      mode = { "o", "x" },
       { "aa", desc = "argument (+ comma)" },
       { "ab", desc = "any bracket ( [ {" },
       { "ac", desc = "comment" },

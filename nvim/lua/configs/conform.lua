@@ -10,6 +10,7 @@ return {
     markdown = { "rumdl" },
     python = { "ruff_organize_imports", "ruff_format" },
     rust = { "rustfmt" }, -- rustup; reads the edition from Cargo.toml
+    sh = { "shfmt" }, -- Mason; Bash scripts get file type sh too
   },
 
   -- On save, unless turned off with <space>uf

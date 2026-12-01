@@ -23,6 +23,9 @@ vim.diagnostic.config {
 -- Server settings: read :h vim.lsp.config for the available options
 -- Command, file types and project root come from nvim-lspconfig (:h lspconfig-all)
 
+-- ─────────────────────────────────────────────────────────────────── Bash ────
+-- Mason: bash-language-server, shellcheck (linting), shfmt (formatting) | Project root: .git
+
 -- ──────────────────────────────────────────────────────────────────── Lua ────
 -- Mason: lua-language-server, stylua
 -- lazydev (plugins/init.lua) tells lua_ls about Neovim, this config and the plugins
@@ -55,6 +58,7 @@ vim.lsp.config("rust_analyzer", {
 -- Servers to start (lspconfig names), in alphabetical order
 
 vim.lsp.enable {
+  "bashls",
   "lua_ls",
   "marksman",
   "ruff",
