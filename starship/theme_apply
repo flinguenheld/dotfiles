@@ -28,7 +28,9 @@ STARSHIP_CONFIG_PART=$(sed -e "/^${STARSHIP_MARK}/,\$d" \
   echo
   echo "${STARSHIP_MARK} from palette.toml (${theme}), do not edit below"
   echo "[palettes.generated]"
+  echo "bg_sudo = \"${alert}\""
   echo "bg_user = \"${c0}\""
+  echo "bg_shell = \"${c3}\""
   echo "bg_ip = \"${c6}\""
   echo "bg_git = \"${c1}\""
   echo "bg_dir = \"${c2}\""
@@ -36,7 +38,9 @@ STARSHIP_CONFIG_PART=$(sed -e "/^${STARSHIP_MARK}/,\$d" \
   echo "bg_status = \"${surface}\""
   echo "bg_transparent = \"#FF000000\""
   echo
+  echo "fg_sudo = \"${background}\""
   echo "fg_user = \"${background}\""
+  echo "fg_shell = \"${background}\""
   echo "fg_ip = \"${background}\""
   echo "fg_git = \"${background}\""
   echo "fg_dir = \"${background}\""
