@@ -29,6 +29,7 @@ and **NvChad** (layout, habits), and Helix-style keys where possible.
         ├── mason.lua           tools to install
         ├── miniai.lua          text objects
         ├── snacks.lua          pickers, explorer, dashboard…
+        ├── tinydiagnostic.lua  LSP messages next to the code
         ├── todo.lua            TODO comments
         ├── treesitter.lua      parsers
         ├── whichkey.lua        key hints, group names
@@ -57,6 +58,7 @@ and **NvChad** (layout, habits), and Helix-style keys where possible.
 | gitsigns.nvim | git signs, hunks, blame |
 | nvim-treesitter (+ textobjects) | parsers, highlighting, `]f` `]a` `]t` `]k` jumps |
 | nvim-lspconfig | LSP server settings |
+| tiny-inline-diagnostic.nvim | LSP messages next to the code, long ones wrapped |
 | lazydev.nvim | lua_ls knows the config and plugins |
 | mason.nvim (+ tool-installer) | installs LSP servers, formatters, tree-sitter |
 | blink.cmp (+ friendly-snippets) | completion, snippets |

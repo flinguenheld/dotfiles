@@ -5,11 +5,12 @@
 
 local severity = vim.diagnostic.severity
 
--- Diagnostics like Helix: message at the end of other lines, full message under the cursor line
+-- Diagnostics: messages next to the code are drawn by tiny-inline-diagnostic (configs/tinydiagnostic.lua),
+-- full message in a popup (<leader>ce)
 vim.diagnostic.config {
   severity_sort = true, -- errors first (signs, popups)
-  virtual_text = { prefix = "", current_line = false },
-  virtual_lines = { current_line = true },
+  virtual_text = false, -- tiny-inline-diagnostic draws them instead (would show twice)
+  float = { border = "single", source = true }, -- popup wraps long messages; shows which tool reported it
   signs = {
     text = {
       [severity.ERROR] = "",

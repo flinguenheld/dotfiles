@@ -12,7 +12,7 @@ o.clipboard = "" -- Neovim's default, like Helix: only Neovim's registers; <spac
 -- o.clipboard = "unnamedplus" -- the "+ register: every yank/delete goes to the system clipboard
 
 o.colorcolumn = "80" -- ruler at column 80
-o.cursorline = true -- highlight the cursor line…
+o.cursorline = false -- highlight the cursor line…
 o.cursorlineopt = "both" -- …the whole line and its number
 o.expandtab = true -- indent with spaces, not tabs
 -- o.guicursor = "n-c-sm:block,i-ci-ve:ver25,r-cr-o-v:hor20,t:block-blinkon500-blinkoff500-TermCursor" -- Visual = underline

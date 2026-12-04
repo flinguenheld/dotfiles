@@ -144,6 +144,13 @@ return {
   },
 
   {
+    "rachartier/tiny-inline-diagnostic.nvim",
+    event = "VeryLazy", -- right after startup (as its README recommends)
+    priority = 1000,
+    opts = require "configs.tinydiagnostic",
+  },
+
+  {
     "saghen/blink.cmp",
     version = "1.*", -- release versions download the ready-made Rust fuzzy matcher (no compiling)
     event = { "InsertEnter", "CmdlineEnter" },

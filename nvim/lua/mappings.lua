@@ -184,14 +184,14 @@ map({ "o", "x" }, "ig", function() require("gitsigns").select_hunk() end, { desc
 -- h is the surround prefix: hh add, hd delete, hr replace, instead of nvim-surround's ys / ds / cs
 -- (Helix has them on ms / md / mr; m stays Neovim's marks here); . repeats them
 
-map("n", "hh", "<Plug>(nvim-surround-normal)", { desc = 'surround add (motion, char): hhiw"' })
+map("n", "hs", "<Plug>(nvim-surround-normal)", { desc = 'surround add (motion, char): hhiw"' })
 map("n", "hH", "<Plug>(nvim-surround-normal-cur)", { desc = "surround add around the line" })
 map("n", "hS", "<Plug>(nvim-surround-normal-line)", { desc = "surround add, pair on own lines" })
 map("n", "hd", "<Plug>(nvim-surround-delete)", { desc = 'surround delete (char): hd"' })
 map("n", "hr", "<Plug>(nvim-surround-change)", { desc = "surround replace (old, new): hr\"'" })
 
 -- Visual: wrap the selection
-map("x", "hh", "<Plug>(nvim-surround-visual)", { desc = "surround selection" })
+map("x", "hs", "<Plug>(nvim-surround-visual)", { desc = "surround selection" })
 map("x", "hS", "<Plug>(nvim-surround-visual-line)", { desc = "surround selection, on new lines" })
 
 -- ────────────────────────────────────────────────────────── Jump (flash) ────
