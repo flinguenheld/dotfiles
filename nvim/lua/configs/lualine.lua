@@ -92,7 +92,11 @@ return {
         cond = diagnostics_elsewhere,
       },
     },
-    lualine_z = { "location", "progress" }, -- line:column, percentage through the file
+    lualine_z = {
+      { "searchcount", maxcount = 9999 }, -- "[2/5]" while the search is highlighted, up to 9999 (shortmess "S" in options.lua hides Neovim's own)
+      "location", -- line:column
+      "progress", -- percentage through the file
+    },
   },
 
   -- ───────────────────────────────────────────────────── Special windows ────

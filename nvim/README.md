@@ -105,7 +105,6 @@ Only what differs from Neovim's defaults (`options.lua`):
 - **Trim on save:** spaces at line ends and empty lines at the end of the file.
 - **Comment continuation:** off (Enter, `o`, `O`).
 - **Treesitter:** highlighting + indent for each file type with a parser.
-- **Search count:** `[2/5]` at the end of the line when the cursor is on a match.
 - **Resize splits:** splits made equal again when the terminal is resized and when the explorer opens.
 
 `plugins/colorscheme.lua`: theme applied at startup and on `SIGUSR1` (see Themes).
